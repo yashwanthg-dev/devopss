@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | College Events</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+
+        <header class="dashboard-header">
+            <h1>Admin Dashboard</h1>
+            <p>Manage college events, announcements and student registrations.</p>
+        </header>
+
+        <section class="login-box admin-form">
+            <h2>Create New Event</h2>
+
+            <input type="text" id="eventTitle"
+                placeholder="Enter event name">
+
+            <textarea id="eventDescription"
+                placeholder="Enter event description"></textarea>
+
+            <input type="date" id="eventDate">
+
+            <input type="text" id="eventVenue"
+                placeholder="Enter event venue">
+
+            <button id="createEventBtn">Create Event</button>
+        </section>
+
+        <section class="events-section">
+            <h2>Publish Announcement</h2>
+
+            <input
+                type="text"
+                id="announcementTitle"
+                placeholder="Enter announcement title"
+            >
+
+            <textarea
+                id="announcementMessage"
+                placeholder="Enter announcement details"
+            ></textarea>
+
+            <button id="publishAnnouncementBtn">
+                Publish Announcement
+            </button>
+
+            <h2>Published Announcements</h2>
+
+            <div id="adminAnnouncements">
+                Loading announcements...
+            </div>
+        </section>
+
+        <section class="events-section">
+            <h2>Manage College Events</h2>
+            <div id="adminEventsList">
+                Loading events...
+            </div>
+        </section>
+
+        <section class="events-section">
+            <h2>Registered Students</h2>
+            <div id="registrationsList">
+                Loading registrations...
+            </div>
+        </section>
+
+    </div>
+
+    <script type="module" src="admin.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard | College Events</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+
+        <header class="dashboard-header">
+            <h1>Student Dashboard</h1>
+            <p>Welcome to the College Event Management System!</p>
+        </header>
+
+        <div class="dashboard-menu">
+            <div class="menu-card">
+                <h2>Available Events</h2>
+                <p>Explore upcoming college events and register for the events you are interested in.</p>
+            </div>
+        </div>
+
+        <section class="events-section">
+            <h2>Upcoming College Events</h2>
+            <div id="eventsList">
+                Loading events...
+            </div>
+        </section>
+
+        <section class="events-section">
+            <h2>My Registrations</h2>
+            <div id="myRegistrations">
+                Loading registrations...
+            </div>
+        </section>
+
+        <section class="events-section">
+            <h2>College Announcements</h2>
+            <div id="studentAnnouncements">
+                Loading announcements...
+            </div>
+        </section>
+
+        <button id="logoutBtn">Logout</button>
+
+    </div>
+
+    <script type="module" src="dashboard.js"></script>
+
+</body>
+</html>
